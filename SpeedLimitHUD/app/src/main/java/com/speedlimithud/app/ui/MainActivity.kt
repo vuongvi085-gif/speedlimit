@@ -119,7 +119,7 @@ class MainActivity : AppCompatActivity() {
         if (!PermissionHelper.hasOverlayPermission(this)) {
             AlertDialog.Builder(this)
                 .setTitle("Cấp quyền hiển thị trên ứng dụng khác")
-                .setMessage("SpeedLimit HUD cần quyền "Hiển thị trên ứng dụng khác" để nổi phía trên Google Maps.")
+                .setMessage("SpeedLimit HUD cần quyền 'Hiển thị trên ứng dụng khác' để nổi phía trên Google Maps.")
                 .setPositiveButton("Mở Cài đặt") { _, _ ->
                     PermissionHelper.openOverlaySettings(this)
                 }
@@ -174,7 +174,7 @@ class MainActivity : AppCompatActivity() {
             !PermissionHelper.hasBackgroundLocation(this) && Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q -> {
                 AlertDialog.Builder(this)
                     .setTitle("Quyền vị trí khi chạy nền")
-                    .setMessage("Để HUD cập nhật liên tục khi bạn đang ở Google Maps, hãy chọn "Cho phép mọi lúc" trong phần quyền vị trí.")
+                    .setMessage("Để HUD cập nhật liên tục khi bạn đang ở Google Maps, hãy chọn 'Cho phép mọi lúc' trong phần quyền vị trí.")
                     .setPositiveButton("Cấp quyền") { _, _ ->
                         permissionLauncher.launch(arrayOf(Manifest.permission.ACCESS_BACKGROUND_LOCATION))
                     }
