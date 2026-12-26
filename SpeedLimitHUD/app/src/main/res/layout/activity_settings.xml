@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Loại phương tiện"
+            android:textColor="@color/text_primary"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_panel_card"
+            android:padding="12dp">
+
+            <RadioButton
+                android:id="@+id/rbVehicleMotorcycle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Xe mô tô / Xe máy (mặc định)"
+                android:textColor="@color/text_primary" />
+
+            <RadioButton
+                android:id="@+id/rbVehicleMoped"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Xe gắn máy (&lt;50cc / điện ≤4kW — tối đa 40 km/h)"
+                android:textColor="@color/text_primary" />
+
+            <RadioButton
+                android:id="@+id/rbVehicleCar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ô tô con"
+                android:textColor="@color/text_primary" />
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Kích thước HUD"
+            android:textColor="@color/text_primary"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_panel_card"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                android:id="@+id/tvScaleValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="100%"
+                android:textColor="@color/accent_cyan" />
+
+            <com.google.android.material.slider.Slider
+                android:id="@+id/sliderScale"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:stepSize="0.05"
+                android:value="1.0"
+                android:valueFrom="0.75"
+                android:valueTo="1.45" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Độ trong suốt HUD"
+            android:textColor="@color/text_primary"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_panel_card"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                android:id="@+id/tvAlphaValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="92%"
+                android:textColor="@color/accent_cyan" />
+
+            <com.google.android.material.slider.Slider
+                android:id="@+id/sliderAlpha"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:stepSize="0.05"
+                android:value="0.92"
+                android:valueFrom="0.35"
+                android:valueTo="1.0" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Ngưỡng cảnh báo vượt tốc độ"
+            android:textColor="@color/text_primary"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_panel_card"
+            android:padding="12dp">
+
+            <RadioButton
+                android:id="@+id/rbThreshold0"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cảnh báo ngay khi vượt giới hạn"
+                android:textColor="@color/text_primary" />
+
+            <RadioButton
+                android:id="@+id/rbThreshold3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cảnh báo khi vượt +3 km/h"
+                android:textColor="@color/text_primary" />
+
+            <RadioButton
+                android:id="@+id/rbThreshold5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cảnh báo khi vượt +5 km/h"
+                android:textColor="@color/text_primary" />
+        </RadioGroup>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_panel_card"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/switchSound"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Âm thanh cảnh báo"
+                android:textColor="@color/text_primary" />
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/switchVibration"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Rung khi vượt tốc độ"
+                android:textColor="@color/text_primary" />
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/switchBatterySaver"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Chế độ tiết kiệm pin (giảm tần suất GPS)"
+                android:textColor="@color/text_primary" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnResetPosition"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="16dp"
+            android:text="Đặt lại vị trí HUD mặc định"
+            android:textColor="@color/text_primary"
+            app:cornerRadius="12dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSaveSettings"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/hud_safe_green"
+            android:text="LƯU CÀI ĐẶT"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            app:cornerRadius="12dp" />
+    </LinearLayout>
+</ScrollView>
