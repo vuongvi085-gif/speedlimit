@@ -99,9 +99,7 @@
             android:layout_width="28dp"
             android:layout_height="24dp"
             android:background="@android:color/transparent"
-
-            android:contentDescription="Thu nhỏ"android:background="@android:color/transparent"
-
+            android:contentDescription="Thu nhỏ"
             android:src="@drawable/ic_minimize" />
 
         <ImageButton
@@ -109,8 +107,7 @@
             android:layout_width="28dp"
             android:layout_height="24dp"
             android:layout_marginStart="8dp"
-android:background="@android:color/transparent"
-
+            android:background="@android:color/transparent"
             android:contentDescription="Đổi kích thước"
             android:src="@drawable/ic_resize" />
 
@@ -119,8 +116,7 @@ android:background="@android:color/transparent"
             android:layout_width="28dp"
             android:layout_height="24dp"
             android:layout_marginStart="8dp"
-         android:background="@android:color/transparent"
-
+            android:background="@android:color/transparent"
             android:contentDescription="Tắt HUD"
             android:src="@drawable/ic_close" />
     </LinearLayout>
