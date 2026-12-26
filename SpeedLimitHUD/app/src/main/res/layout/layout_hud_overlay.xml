@@ -98,8 +98,10 @@
             android:id="@+id/btnHudMinimize"
             android:layout_width="28dp"
             android:layout_height="24dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:contentDescription="Thu nhỏ"
+            android:background="@android:color/transparent"
+
+            android:contentDescription="Thu nhỏ"android:background="@android:color/transparent"
+
             android:src="@drawable/ic_minimize" />
 
         <ImageButton
@@ -107,7 +109,8 @@
             android:layout_width="28dp"
             android:layout_height="24dp"
             android:layout_marginStart="8dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
+android:background="@android:color/transparent"
+
             android:contentDescription="Đổi kích thước"
             android:src="@drawable/ic_resize" />
 
@@ -116,7 +119,8 @@
             android:layout_width="28dp"
             android:layout_height="24dp"
             android:layout_marginStart="8dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
+         android:background="@android:color/transparent"
+
             android:contentDescription="Tắt HUD"
             android:src="@drawable/ic_close" />
     </LinearLayout>
